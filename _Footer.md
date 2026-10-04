@@ -1,0 +1,1 @@
+Wiki généré depuis la branche `main` de [parime/Configuration-glpi-auto](https://github.com/parime/Configuration-glpi-auto) — [signaler un problème](https://github.com/parime/Configuration-glpi-auto/issues)
