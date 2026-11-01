@@ -1,4 +1,4 @@
-> 📄 Page générée automatiquement depuis [`README.en.md`](https://github.com/parime/Configuration-glpi-auto/blob/main/README.en.md) — modifiez ce fichier dans le dépôt, pas cette page.
+> 📄 Page générée automatiquement depuis [`README.en.md`](https://github.com/parime/Configuration-glpi-auto/blob/main/README.en.md) - modifiez ce fichier dans le dépôt, pas cette page.
 
 # Configuration GLPI Auto
 

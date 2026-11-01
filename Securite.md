@@ -1,4 +1,4 @@
-> 📄 Page générée automatiquement depuis [`SECURITY.md`](https://github.com/parime/Configuration-glpi-auto/blob/main/SECURITY.md) — modifiez ce fichier dans le dépôt, pas cette page.
+> 📄 Page générée automatiquement depuis [`SECURITY.md`](https://github.com/parime/Configuration-glpi-auto/blob/main/SECURITY.md) - modifiez ce fichier dans le dépôt, pas cette page.
 
 [🇫🇷 Français](#-français) · [🇬🇧 English](#-english)
 
