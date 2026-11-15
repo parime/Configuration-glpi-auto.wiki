@@ -187,6 +187,8 @@ reglages recommandes du profil choisi, sans repasser par chaque etape. Voir le
 
 ## Documentation
 
+Règles communes à tous les plugins de parime, à lire avant de contribuer : [charte commune des plugins](https://github.com/parime/glpi-plugin-template/blob/main/CHARTE.md).
+
 - [Tutoriel](Tutoriel) : parcours pas a pas des 20 etapes de l'assistant, avec capture
   d'ecran de chacune.
 - [Guide ITIL](Guide-ITIL) : pourquoi l'assistant propose ce qu'il propose - quelle
